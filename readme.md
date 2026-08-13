@@ -1,1 +1,1 @@
-Welcome to our BCA Portal
+Welcome to our College Portal
